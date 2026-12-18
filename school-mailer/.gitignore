@@ -1,0 +1,9 @@
+build/
+target/
+out/
+.gradle/
+.idea/
+*.iml
+data/credentials.enc
+logs/*
+!logs/.gitkeep
